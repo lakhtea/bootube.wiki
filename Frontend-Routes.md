@@ -1,3 +1,20 @@
 * /
   * Splash - Landing page
-* 
+* /login
+  * NewSessionForm
+* /signup
+  * NewUserForm
+* /feed
+  * HomePage
+    * Video
+      * VideoDetail
+* /users/:user_id
+  * Channel
+    * Video
+      * VideoDetail
+* /videos/new
+  * VideoUploadForm
+* /videos/video_id
+  * VideoShow
+* /videos/video_id/edit
+  * VideoUploadForm
