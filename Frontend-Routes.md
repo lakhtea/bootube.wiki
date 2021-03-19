@@ -17,4 +17,4 @@
 * /videos/video_id
   * VideoShow
 * /videos/video_id/edit
-  * VideoUploadForm
+  * EditVideoForm
