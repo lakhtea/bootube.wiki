@@ -40,10 +40,12 @@
       4: {
          id: 4,
          username: "lord_lakhte",
+         subscribers: 4201938571873,
     },
      17: {
         id: 17,
         username: "dane_the_mane",
+        subscribers: 6,
       }
     }
   },
