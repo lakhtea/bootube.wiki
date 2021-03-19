@@ -25,9 +25,9 @@
 ### `likes`
 
 - `POST /api/likes` - like/dislike a video
-- `DELETE /api/likes/:id` - unlike a video
+- `DELETE /api/likes/:id` - remove a like/dislike on a video
 
 ### `comments`
 
-- `POST /api/comments` - comment on a video
-- `POST /api/users/user_id/comments` - all comments from a specific user
+- `POST /api/videos/video_id/comments` - comment on a video
+- `GET /api/videos/video_id/comments` - all comments from a specific video
