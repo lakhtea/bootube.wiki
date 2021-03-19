@@ -3,9 +3,12 @@
 * Sign Up/In
 * Demo Login
 * Can't upload videos while signed out
+* Can't like/dislike videos while signed out
+* Can't comment on videos while signed out
+* Can watch uploaded videos while signed out
+* Can search for videos while signed out
 ## 3. Video Upload & Playback (03/22/2021)
 * Allow users to upload videos when signed in
-* Allow users to watch uploaded videos
 ## 4. Likes/Dislikes for videos (03/23/2021)
 * Allow users to like/dislike videos when signed in
 ## 5. Comments (03/24/2021)
