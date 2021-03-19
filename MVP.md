@@ -21,4 +21,5 @@
 ## 6. Search (03/25/2021)
 * Allow users to search for videos regardless of signed in status
 * Search by video title
+* Search by channel name (username)
 ## 7. Production README (03/26/2021)
