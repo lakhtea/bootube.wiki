@@ -10,7 +10,6 @@
 ## 3. Video Upload & Playback (03/22/2021)
 * Allow users to upload videos when signed in
 * Allow users to delete/edit their own videos
-* Video playback will give 
 ## 4. Likes/Dislikes for videos (03/23/2021)
 * Allow users to like videos when signed in
 * Allow users to dislike videos when signed in
