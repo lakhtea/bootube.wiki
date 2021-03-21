@@ -1,13 +1,12 @@
 * /
   * Splash - Landing page
+    * HomePage
+      * Video
+        * VideoDetail
 * /login
   * NewSessionForm
 * /signup
   * NewUserForm
-* /feed
-  * HomePage
-    * Video
-      * VideoDetail
 * /users/:user_id
   * Channel
     * Video
